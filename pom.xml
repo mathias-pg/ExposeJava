@@ -14,9 +14,8 @@
         <maven.compiler.release>21</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 
-        <!-- A REMPLACER par les valeurs affichées dans SonarQube Cloud -->
-        <sonar.organization>A_REMPLACER</sonar.organization>
-        <sonar.projectKey>A_REMPLACER</sonar.projectKey>
+        <sonar.organization>mathias-pg</sonar.organization>
+        <sonar.projectKey>mathias-pg_ExposeJava</sonar.projectKey>
         <sonar.host.url>https://sonarcloud.io</sonar.host.url>
     </properties>
 
